@@ -1,0 +1,14 @@
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\bin\Debug\net9.0\Student Management (oop + c#).exe
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\bin\Debug\net9.0\Student Management (oop + c#).deps.json
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\bin\Debug\net9.0\Student Management (oop + c#).runtimeconfig.json
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\bin\Debug\net9.0\Student Management (oop + c#).dll
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\bin\Debug\net9.0\Student Management (oop + c#).pdb
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\Student Management (oop + c#).GeneratedMSBuildEditorConfig.editorconfig
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\Student Management (oop + c#).AssemblyInfoInputs.cache
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\Student Management (oop + c#).AssemblyInfo.cs
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\Student Management (oop + c#).csproj.CoreCompileInputs.cache
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\Student Management (oop + c#).dll
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\refint\Student Management (oop + c#).dll
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\Student Management (oop + c#).pdb
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\Student Management (oop + c#).genruntimeconfig.cache
+E:\vs\Bank transactions program\Student Management (oop + c#)\Student Management (oop + c#)\obj\Debug\net9.0\ref\Student Management (oop + c#).dll
